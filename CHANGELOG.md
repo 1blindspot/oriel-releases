@@ -1,5 +1,14 @@
 # What's new in Oriel
 
+## 4.0.1 — five copies of everything
+
+- **The 5 newest backups**: Oriel now keeps the 5 newest full backups (in its backups folder and in your cloud
+  folder) and the 5 newest copies of each database. Older ones go to the Recycle Bin, never deleted for good on
+  their own, and only after Oriel checks that the newest copy is complete.
+- **Updates** keep the 5 newest previous versions of the app; older ones go to the Recycle Bin.
+- When a library's disk is not connected, the newest backup that still has it is always kept.
+- A copy that does not fit in the Recycle Bin stays where it is until you decide.
+
 ## 4.0.0 — the first stable version
 
 Oriel 4.0.0 brings together everything of 3.4.0 to 3.8.0, and it is no longer a beta.
