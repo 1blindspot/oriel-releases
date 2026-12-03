@@ -1,5 +1,10 @@
 # What's new in Oriel
 
+## 4.0.2 — removing a client forgets its disk
+
+- **Remove from the app** now also stops watching the client's disks: Oriel no longer waits for them and closes their
+  notices. Before, a removed client whose disk was gone kept the notice "Oriel waits".
+
 ## 4.0.1 — five copies of everything
 
 - **The 5 newest backups**: Oriel now keeps the 5 newest full backups (in its backups folder and in your cloud
