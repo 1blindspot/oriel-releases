@@ -34,7 +34,7 @@ sentence-transformers, ctranslate2, faster-whisper, onnx, onnxruntime, onnx-asr,
 NumPy, SciPy, pandas, scikit-learn, scikit-image, Pillow, PyAV, librosa, soundfile, pydub, numba, matplotlib, Flask,
 Flask-SocketIO, Werkzeug, Jinja2, FastAPI, uvicorn, starlette, httpx, requests, aiohttp, pydantic, SQLAlchemy,
 OpenTimelineIO (and its FCP / CMX adapters), pywebview, pythonnet, psutil, insightface (code), pyannote.audio (code),
-lightning, gradio, nagisa, PyYAML, rich, tqdm and their dependencies.
+lightning, nagisa, PyYAML, rich, tqdm and their dependencies.
 
 Weak copyleft (commercial use allowed; changes to these libraries themselves must be shared): `certifi`, `bidict`,
 `tqdm`, `orjson` (MPL-2.0); `soxr` (LGPL-2.1).
