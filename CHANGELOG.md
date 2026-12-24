@@ -1,5 +1,46 @@
 # What's new in Oriel
 
+## 4.2.0 — a more polished interface
+
+- **Refined logo**: the same ring with its spark, now bigger, centred in the gap and lighter, so it reads at small sizes
+  too. Every icon was redrawn.
+- **Smooth movement everywhere**: tabs and switches slide, results come in one after another, thumbnails fade in, a
+  decided card leaves and the others close the gap. Settings › Appearance › Animations rules all of it ("Never" stops it).
+- **While searching or loading** you see the shape of what is coming instead of an empty page.
+- Result and player buttons are Oriel's own icons. Lists, selectors and margins look the same on every screen.
+- **The window opens without waiting for a slow disk**: the last known figures first, the new ones as soon as they are read.
+- **Analyze opens faster**, and the inbox check reads the disk far less often.
+- **Fixed: duplicates that were not.** In a library of thousands of pictures, Oriel often called two unrelated ones "very
+  similar". It now compares the two pictures for real. Wrong pairs already in your list are marked "Not the same picture",
+  and no batch deletes or replaces anything because of them.
+- **Fixed**: two pages of one document are no longer rejected by themselves as copies.
+- **Fixed**: People said "no faces yet" while it was loading; Analyze and Review were cut in narrow panels.
+- **Fixed**: searching right after opening could say that the model does not support text.
+
+## 4.1.1 — less memory, faster searches, clearer messages
+
+- **Less memory**: a search by meaning no longer keeps a model on the graphics card, and Oriel no longer restarts
+  itself to free it.
+- **Faster searches on mechanical and USB disks**: the database is read whole before a search. Orders with many phrases
+  no longer repeat the same work.
+- **Searching inside a project is about 5 times faster**, with the same results.
+- **Disconnected disk**: Oriel says so instead of "internal error", and never creates an empty library in its place.
+- The "disk not connected" notice closes by itself when the disk (or Google Drive) is back.
+- **Security**: Pillow 13, certifi, brotli and filelock updated, gradio removed; the interface's build tools updated.
+
+## 4.1.0 — clean your library
+
+- **Clean library** (Library › All media, and Settings › Clients): one window with what is left over — rejected files, originals
+  already converted, cut downloads, empty files and discarded files. Pick, press Clean, and Oriel **asks before** it
+  does anything. Everything goes to the Recycle Bin. Files a Premiere project uses are never listed (After Effects
+  projects are not read).
+- **Fixed**: the automatic review could copy the whole database every 10 minutes when a duplicate's file was no longer
+  there. Nothing is copied now when the database did not change, and normal changes share one copy every 10 minutes.
+- **Fixed**: the alarm for too many backups counts every copy again.
+- **Lighter**: the Review list opens several times faster, a minimised window no longer asks the server, and the
+  server's log has a size limit.
+- "Is it used by a project?" now reads every Premiere project in the client's projects folder.
+
 ## 4.0.2 — removing a client forgets its disk
 
 - **Remove from the app** now also stops watching the client's disks: Oriel no longer waits for them and closes their
