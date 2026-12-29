@@ -1,5 +1,16 @@
 # What's new in Oriel
 
+## 4.2.1 — a disk that arrives late
+
+- **Fixed: Oriel stayed in the wrong folder when it started before the library's disk.** Review and the automatic
+  intake looked empty until a restart. Oriel now goes back to the library by itself when the disk answers: with the same
+  letter, with another one, or when it is unplugged while Oriel is open.
+- **Without the disk, nothing is saved anywhere else.** A fixed line says "Disk disconnected", the automatic intake waits,
+  and everything goes on by itself when the disk is back. Review no longer says "nothing needs you" when it cannot read
+  the list.
+- **A safeguard when cleaning a project's uses** (`prune-uses --apply`): if the project's folder is not found, or was
+  moved, the order is refused, says why and deletes nothing.
+
 ## 4.2.0 — a more polished interface
 
 - **Refined logo**: the same ring with its spark, now bigger, centred in the gap and lighter, so it reads at small sizes
