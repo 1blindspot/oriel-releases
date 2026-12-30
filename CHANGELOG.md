@@ -1,5 +1,12 @@
 # What's new in Oriel
 
+## 4.2.2 — the first searches
+
+- **Fixed: right after opening Oriel, a search could miss results without saying so.** The two search models could load at
+  the same moment and one of them failed. They now load one after the other, and a failure is written in the log.
+- **Fixed: the loading screen could stay for up to 30 seconds** with a slow or busy disk. The window opens as soon as it
+  knows which client is active; the library's figures come a moment later.
+
 ## 4.2.1 — a disk that arrives late
 
 - **Fixed: Oriel stayed in the wrong folder when it started before the library's disk.** Review and the automatic
